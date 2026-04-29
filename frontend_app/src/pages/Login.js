@@ -26,7 +26,7 @@ return(
 
 <div className="login-box">
 <h1>🏥 NS Hospital</h1>
-<h2>Staff Login</h2>
+<h2> Login</h2>
 
 <input
 type="text"
@@ -48,9 +48,7 @@ Login
 
 {error && <p className="error">{error}</p>}
 
-<p className="hint">
-Demo Login: admin / 1234
-</p>
+
 
 </div>
 

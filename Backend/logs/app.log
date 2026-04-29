@@ -4,3 +4,7 @@
 2026-04-28 23:38:12,701 - main - INFO - Response: GET /docs - Status: 200 - Duration: 0.001s
 2026-04-28 23:38:12,887 - main - INFO - Request: GET /openapi.json
 2026-04-28 23:38:12,979 - main - INFO - Response: GET /openapi.json - Status: 200 - Duration: 0.092s
+2026-04-28 23:54:17,648 - main - INFO - Starting application...
+2026-04-28 23:54:17,650 - main - INFO - Database tables created
+2026-04-29 10:55:52,046 - main - INFO - Starting application...
+2026-04-29 10:55:52,062 - main - INFO - Database tables created
